@@ -1,0 +1,10 @@
+{
+  "name": "Liquid Glass AI Chat",
+  "short_name": "Chat",
+  "description": "Magyar nyelvű AI csevegőalkalmazás Liquid Glass felülettel és valós idejű streaming válaszokkal.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#050510",
+  "lang": "hu"
+}

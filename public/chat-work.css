@@ -1,0 +1,48 @@
+.sb-hdr-back{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--fg2);
+  cursor: pointer;
+}
+.sb-hdr-back svg{
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.sb-hdr-back:active{
+  transform: scale(.88);
+  opacity: .7;
+}
+.thinking.is-thinking-active summary{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.thinking-pulse{
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-left: auto;
+  border-radius: 50%;
+  background: #7c8aff;
+  box-shadow: 0 0 10px rgba(124, 138, 255, .8);
+  animation: thinking-pulse-anim 1.3s ease-in-out infinite;
+}
+.thinking-text.thinking-pending{
+  color: var(--fg3);
+  font-style: italic;
+}
+@keyframes thinking-pulse-anim{
+  0%, 100%{ opacity: .35; transform: scale(.85); }
+  50%{ opacity: 1; transform: scale(1.15); }
+}

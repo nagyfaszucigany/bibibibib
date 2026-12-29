@@ -1,0 +1,6 @@
+{
+  "name": "Liquid Glass AI Chat",
+  "description": "Magyar nyelvű AI csevegőalkalmazás Liquid Glass felülettel és valós idejű streaming válaszokkal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
